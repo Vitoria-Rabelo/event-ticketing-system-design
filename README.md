@@ -6,8 +6,7 @@ Desenho de arquitetura pensado para lidar com picos altos de acesso na venda de 
 
 ## Diagrama
 
-```mermaid
-```
+![!Arquitetura](./arquitetura.png)
 
 ## Como funciona
 
